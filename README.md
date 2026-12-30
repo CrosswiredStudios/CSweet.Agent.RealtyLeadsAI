@@ -1,5 +1,7 @@
 # RealtyLeadsAI Lead Research Analyst
 
+[Version 0.4.0](releases/0.4.0.md) uses SDK 5.80.0 for shared ticket discussions and recovery within existing permissions.
+
 Version 0.3.2 on SDK 5.8.0. An individual-contributor agent that turns a bounded
 research brief into a **lead brief** using the two RealtyLeadsAI read capabilities a
 human has explicitly granted. It has no provider key, HTTP client, MCP transport,
